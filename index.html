@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pugalenthi P — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <div class="bar">
+  <a href="#home" class="logo">Pugal<span>.</span>dev</a>
+  <nav id="nav">
+   <a href="#home">Home</a><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="btns">
+   <button class="icon" id="theme" aria-label="Toggle theme">🌙</button>
+   <button class="icon" id="menu" aria-label="Open menu">☰</button>
+  </div>
+ </div>
+</header>
+
+<section id="home">
+ <p class="hi reveal">Hello, I’m</p>
+ <h1 class="reveal">Pugalenthi P</h1>
+ <p class="role reveal">Aspiring <b id="role"></b></p>
+ <p class="sub reveal hero-sub">AI &amp; ML engineering student who loves building intelligent systems, robots and clean interfaces.</p>
+ <div class="cta reveal">
+  <a class="btn fill" href="#projects">View my work</a>
+  <a class="btn line" href="#contact">Contact me</a>
+ </div>
+</section>
+
+<section id="about">
+ <h2 class="reveal">About Me</h2>
+ <p class="sub reveal">A little about who I am.</p>
+ <div class="about reveal">
+  <div>
+   <p>I’m a B.E. Computer Science (AI &amp; ML) student from Tamil Nadu, India, working toward a career in AI and Robotics engineering.</p>
+   <p>I enjoy turning ideas into working projects, from farm-robot simulations to web apps, and I also design posters and UI layouts. I’m currently learning full-stack development and looking for AI/ML, Python and software development internships.</p>
+  </div>
+  <div class="stats">
+   <div class="stat"><b>3+</b><span>Projects built</span></div>
+   <div class="stat"><b>6th</b><span>Semester</span></div>
+   <div class="stat"><b>5</b><span>Languages &amp; tools</span></div>
+   <div class="stat"><b>2028</b><span>Graduating</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="education">
+ <h2 class="reveal">Education</h2>
+ <p class="sub reveal">My academic journey.</p>
+ <div class="tl reveal">
+  <h3 class="edu-title">B.E. Computer Science &amp; Engineering (AI &amp; ML)</h3>
+  <p class="edu-school">CSI College of Engineering, Ketti, The Nilgiris</p>
+  <p class="edu-date">2024 – 2028 · Currently in 6th semester</p>
+ </div>
+</section>
+
+<section id="skills">
+ <h2 class="reveal">Technical Skills</h2>
+ <p class="sub reveal">Tools and areas I work with.</p>
+ <div class="skillgroup reveal"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">Java</span></div></div>
+ <div class="skillgroup reveal"><h3>Web</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Full-stack (learning)</span></div></div>
+ <div class="skillgroup reveal"><h3>AI &amp; Robotics</h3><div class="chips"><span class="chip">Artificial Intelligence</span><span class="chip">Machine Learning</span><span class="chip">Robotics</span></div></div>
+ <div class="skillgroup reveal"><h3>Design</h3><div class="chips"><span class="chip">UI/UX</span><span class="chip">Graphic Design</span><span class="chip">Poster Design</span></div></div>
+</section>
+
+<section id="projects">
+ <h2 class="reveal">Projects</h2>
+ <p class="sub reveal">Things I’ve built and explored.</p>
+ <div class="grid">
+  <article class="card reveal"><h3>🌾 AGRIBOT</h3><p>Farm-robot simulation on a six-wheel rocker-bogie chassis with seeding, irrigation, spraying and mowing modules, designed for Nilgiris farms.</p><span class="tag">Robotics</span><span class="tag">Simulation</span><p class="card-link"><a class="more" href="https://github.com/nameispugal07" target="_blank" rel="noopener">View on GitHub →</a></p></article>
+  <article class="card reveal"><h3>💊 MEDIBOT / DOSEBOT</h3><p>A healthcare-focused bot project aimed at making medicine handling simpler and more reliable.</p><span class="tag">AI</span><span class="tag">Healthcare</span><p class="card-link"><a class="more" href="https://github.com/nameispugal07" target="_blank" rel="noopener">View on GitHub →</a></p></article>
+  <article class="card reveal"><h3>🎓 College Social Platform</h3><p>A social web platform concept for students of my college to connect and share.</p><span class="tag">Web</span><span class="tag">UI/UX</span><p class="card-link"><a class="more" href="https://github.com/nameispugal07" target="_blank" rel="noopener">View on GitHub →</a></p></article>
+ </div>
+</section>
+
+<section id="contact">
+ <h2 class="reveal">Contact</h2>
+ <p class="sub reveal">Open to internships and collaborations. Say hello!</p>
+ <form id="form" class="reveal" novalidate>
+  <div><input id="name" placeholder="Your name" autocomplete="name"><div class="err" id="e-name"></div></div>
+  <div><input id="email" type="email" placeholder="Your email" autocomplete="email"><div class="err" id="e-email"></div></div>
+  <div><textarea id="msg" rows="5" placeholder="Your message"></textarea><div class="err" id="e-msg"></div></div>
+  <button class="btn fill" type="submit">Send message</button>
+  <div id="status" role="status"></div>
+ </form>
+ <div class="links reveal">
+  <a class="btn line" href="https://github.com/nameispugal07" target="_blank" rel="noopener">GitHub</a>
+  <a class="btn line" href="https://www.linkedin.com/in/pugalenthi-p-40b17a32a" target="_blank" rel="noopener">LinkedIn</a>
+  <a class="btn line" href="mailto:nameispugal07@gmail.com">Email</a>
+ </div>
+</section>
+
+<button id="top" class="icon" aria-label="Back to top">↑</button>
+<footer>© <span id="yr"></span> Pugalenthi P · Built with HTML, CSS &amp; JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
